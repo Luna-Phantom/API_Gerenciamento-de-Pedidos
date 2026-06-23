@@ -5,6 +5,6 @@ config = Settings.from_env()
 
 client = MongoClient(config.mongo_url)
 
-db = client["techsolution_marica"]
+db = client["Gerenciamento_Pedidos"]
 
 pedidos_collection = db["pedidos"]
