@@ -47,8 +47,8 @@ Para comprovar que o evento está sendo publicado para o consumo de outros siste
 
 ```bash
 docker-compose exec kafka kafka-console-consumer --bootstrap-server localhost:9092 --topic pedidos_criados --from-beginning
-Ao criar um pedido no Swagger, o evento em formato JSON aparecerá em tempo real neste terminal.
 ```
+Ao criar um pedido no Swagger, o evento em formato JSON aparecerá em tempo real neste terminal.
 
 2. Verificando o RabbitMQ
 Para visualizar a mensagem mínima de identificação roteada para a fila de trabalho:
